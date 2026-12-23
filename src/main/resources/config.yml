@@ -1,0 +1,63 @@
+# Times look like 30s, 5m, 1h or 1d. Graves only count down while the server is running.
+
+# How long only the owner can open their grave. 0 lets anyone open it straight away,
+# and "forever" keeps it locked until its time runs out
+locked-for: 5m
+
+# How long a grave lasts, or "forever"
+lasts-for: 30m
+
+# What happens to anything left when the time runs out: drop or delete
+when-time-runs-out: drop
+
+# How much of a player's XP goes in the grave, from 0 to 100
+xp-percent: 100
+
+# Make graves for players killed by other players.
+# false drops their items like normal, so the killer can take them
+pvp-graves: true
+
+# Most graves a player can have. The oldest one's time runs out when they go over. 0 for no limit
+max-graves: 5
+
+# Give players a compass to their grave when they respawn
+compass: true
+
+# Worlds with no graves
+disabled-worlds: []
+
+# Colours look like <gray>, <white>, <bold> or <#9ca3af>
+prefix: "<dark_gray>[</dark_gray><white>Graves</white><dark_gray>]</dark_gray>"
+menu-title: "Graves"
+
+# The text floating above each grave. You can use: <player> <time>
+label:
+  name: "<white><player>'s grave</white>"
+  locked: "<gray>Locked for <white><time></white></gray>"
+  always-locked: "<gray>Only <player> can open this</gray>"
+  open: "<green>Anyone can open this</green>"
+  ends: "<gray>Gone in <white><time></white></gray>"
+
+# You can use: <player> <x> <y> <z> <world> <time> <count> <xp>
+messages:
+  made: "Your things are in a grave at <white><x>, <y>, <z></white> in <white><world></white>."
+  made-locked: "Only you can open it for <white><time></white>."
+  made-always-locked: "Only you can open it."
+  got-it: "You got your things back."
+  got-theirs: "You took what was in <white><player></white>'s grave."
+  full: "Your inventory is full, so <white><count></white> items are still in the grave."
+  taken: "<white><player></white> took things from your grave."
+  still-locked: "This grave is locked to <white><player></white> for <white><time></white>."
+  always-locked: "Only <white><player></white> can open this grave."
+  staff-hint: "Sneak and right-click to open it as staff."
+  dropped: "Your grave's time ran out, so everything in it dropped at <white><x>, <y>, <z></white>."
+  deleted: "Your grave's time ran out, and everything in it is gone."
+  none: "You don't have any graves."
+  none-theirs: "<white><player></white> doesn't have any graves."
+  compass: "Your compass now points to that grave."
+  compass-full: "Make some room in your inventory for the compass."
+  no-world: "That grave's world isn't loaded."
+  visited: "Took you to <white><player></white>'s grave."
+  no-permission: "You can't use that."
+  players-only: "Only players can do that."
+  reloaded: "Config reloaded."

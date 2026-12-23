@@ -1,0 +1,22 @@
+name: PlayerGraves
+prefix: Graves
+version: "${version}"
+main: info.xcharlottex.playergraves.PlayerGraves
+api-version: "26.3"
+author: xCh4rL0ttEx
+website: https://xcharlottex.info
+description: Keeps your items and XP in a grave when you die, locked to you at first
+libraries:
+  - org.jetbrains.kotlin:kotlin-stdlib:${kotlin}
+commands:
+  graves:
+    description: See your graves, where they are and how long is left
+    usage: /graves [player|reload]
+    aliases: [grave]
+permissions:
+  graves.use:
+    description: Get a grave when you die, and use /graves
+    default: true
+  graves.admin:
+    description: See and visit anyone's graves, open locked ones by sneaking, and reload
+    default: op
