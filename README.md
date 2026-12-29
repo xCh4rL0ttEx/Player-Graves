@@ -22,6 +22,10 @@ This is a drawn preview with a made-up player, so it may look slightly different
 - If you fall into the void or lava, your grave goes where you last stood safely
 - Explosions, pistons, water and other players can't break graves
 
+## With Player Waypoints
+
+With [Player Waypoints](https://github.com/xCh4rL0ttEx/Player-Waypoints) on the server too, players with its mod see a marker on each of their own graves.
+
 ## Installing
 
 You need a [Paper](https://papermc.io) 26.3 server with Java 25.

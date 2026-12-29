@@ -2,9 +2,14 @@ package info.xcharlottex.playergraves;
 
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.format.NamedTextColor;
+import org.bukkit.Location;
 import org.bukkit.command.CommandSender;
 import org.bukkit.command.PluginCommand;
 import org.bukkit.plugin.java.JavaPlugin;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.UUID;
 
 public final class PlayerGraves extends JavaPlugin {
 
@@ -48,6 +53,16 @@ public final class PlayerGraves extends JavaPlugin {
 
     GraveCompass compass() {
         return compass;
+    }
+
+    /** For Player Waypoints: where someone's graves are, newest first. */
+    public List<Location> gravesOf(UUID player) {
+        List<Location> found = new ArrayList<>();
+        for (Grave grave : graves.of(player)) {
+            Location at = grave.middle();
+            if (at != null && !grave.ending) found.add(at);
+        }
+        return found;
     }
 
     void tell(CommandSender to, Component message) {
